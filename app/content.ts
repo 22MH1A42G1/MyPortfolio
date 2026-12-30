@@ -63,7 +63,7 @@ export const projects = [
     body: "Users upload files, choose an operation and download the results. The app keeps a task history in a database so that users can review earlier jobs.",
     stack: ["Flask", "PostgreSQL", "SQLite", "Python"],
     repo: "Python-File-Automation",
-    note: "The deployment requires a private login. The repository includes a local version.",
+    demo: "https://python-file-automation.vercel.app",
   },
   {
     title: "Traffic violation reporter",
