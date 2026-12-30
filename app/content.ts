@@ -39,7 +39,7 @@ export const projects = [
     body: "Hospitals train models locally and share model updates. Doctors can enter patient measurements, review a risk estimate and download a PDF report. I built this as a team project for my final year.",
     stack: ["Python", "Django", "SQLite", "Machine learning"],
     repo: "HeartFL-Django",
-    demo: "https://adityaindana.pythonanywhere.com",
+    demo: "https://adityaindana.pythonanywhere.com/",
   },
   {
     title: "Wind power prediction",
@@ -63,7 +63,7 @@ export const projects = [
     body: "Users upload files, choose an operation and download the results. The app keeps a task history in a database so that users can review earlier jobs.",
     stack: ["Flask", "PostgreSQL", "SQLite", "Python"],
     repo: "Python-File-Automation",
-    demo: "https://python-file-automation.vercel.app",
+    demo: "https://python-file-automation.vercel.app/",
   },
   {
     title: "Traffic violation reporter",
