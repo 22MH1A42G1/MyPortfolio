@@ -39,7 +39,7 @@ export const projects = [
     body: "Hospitals train models locally and share model updates. Doctors can enter patient measurements, review a risk estimate and download a PDF report. I built this as a team project for my final year.",
     stack: ["Python", "Django", "SQLite", "Machine learning"],
     repo: "HeartFL-Django",
-    note: "The hosted app is offline. The source includes instructions for a local setup.",
+    demo: "https://adityaindana.pythonanywhere.com",
   },
   {
     title: "Wind power prediction",
