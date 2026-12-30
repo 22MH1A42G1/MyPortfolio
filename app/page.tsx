@@ -450,7 +450,7 @@ function CaseStudy({
           </div>
           {"note" in p && (
             <div className="notice">
-              {p.art === 0 || p.art === 6 ? <CirclePause /> : <Info />}
+              {Number(p.art) === 0 || Number(p.art) === 6 ? <CirclePause /> : <Info />}
               {p.note}
             </div>
           )}
